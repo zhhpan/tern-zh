@@ -2,6 +2,13 @@
    translated paragraph the available label width when the original is hidden. */
 .pf.sheet .pf-lbl > .h { min-width: 100% !important; }
 
+/* A stacked label can shrink to its title's width. Give the description
+   a width while preserving the native 360px limit. */
+.pf.sheet .pf-row.stack > .pf-lbl > .h {
+    width: 100% !important;
+    max-width: 360px !important;
+}
+
 .pf-row[data-q^="agent opens" i][data-q*="where a new agent block goes." i]:not([data-q*="replace takes the tab's only pane when it" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"新智能体的打开方式"; font-size:13.5px; line-height:19px; }
 }
