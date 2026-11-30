@@ -1,7 +1,7 @@
 local tern = require("tern")
 local titles = require("./titles")
 
-for _, name in ipairs({"core-extra", "keyboard"}) do
+for _, name in ipairs({"pages", "core-extra", "keyboard", "compat-0939"}) do
     tern.css(name, tern.fs.read(name .. ".css"))
 end
 

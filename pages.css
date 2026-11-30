@@ -18,15 +18,15 @@
   &::after { content:"选择新智能体区块的位置。选择“替换”时，如果当前标签页只有一个停在提示符处的空闲 Shell，就在原处打开；其他情况会分屏打开。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="agent opens" i][data-q*="where a new agent block goes. replace takes" i] .pf-seg > button:nth-child(1):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="agent opens" i][data-q*="where a new agent block goes. replace takes" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"分屏"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="agent opens" i][data-q*="where a new agent block goes. replace takes" i] .pf-seg > button:nth-child(2):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="agent opens" i][data-q*="where a new agent block goes. replace takes" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"替换"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="agent opens" i][data-q*="where a new agent block goes. replace takes" i] .pf-seg > button:nth-child(3):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="agent opens" i][data-q*="where a new agent block goes. replace takes" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"新标签页"; font-size:12.5px; line-height:16px; }
 }
 
@@ -122,15 +122,15 @@
   &::after { content:"选择浅色、深色，或跟随系统外观。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="appearance" i][data-q*="light, dark, or following the system." i] .pf-seg > button:nth-child(1):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="appearance" i][data-q*="light, dark, or following the system." i] .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"跟随系统"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="appearance" i][data-q*="light, dark, or following the system." i] .pf-seg > button:nth-child(2):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="appearance" i][data-q*="light, dark, or following the system." i] .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"浅色"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="appearance" i][data-q*="light, dark, or following the system." i] .pf-seg > button:nth-child(3):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="appearance" i][data-q*="light, dark, or following the system." i] .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"深色"; font-size:12.5px; line-height:16px; }
 }
 
@@ -230,15 +230,15 @@
   &::after { content:"如果程序文字与背景的对比度太低，自动调整至符合 WCAG AA 的对比度。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="contrast correction" i][data-q*="relights program text that reads too" i] .pf-seg > button:nth-child(1):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="contrast correction" i][data-q*="relights program text that reads too" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"仅浅色主题"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="contrast correction" i][data-q*="relights program text that reads too" i] .pf-seg > button:nth-child(2):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="contrast correction" i][data-q*="relights program text that reads too" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"始终"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="contrast correction" i][data-q*="relights program text that reads too" i] .pf-seg > button:nth-child(3):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="contrast correction" i][data-q*="relights program text that reads too" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"关闭"; font-size:12.5px; line-height:16px; }
 }
 
@@ -250,15 +250,15 @@
   &::after { content:"停止动画、推理强度的火焰效果和运行中的脉冲效果，支持此设置的程序也会减少动画。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="reduce motion" i][data-q*="stills animations, the effort fire and the" i] .pf-seg > button:nth-child(1):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="reduce motion" i][data-q*="stills animations, the effort fire and the" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"跟随系统"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="reduce motion" i][data-q*="stills animations, the effort fire and the" i] .pf-seg > button:nth-child(2):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="reduce motion" i][data-q*="stills animations, the effort fire and the" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"开启"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="reduce motion" i][data-q*="stills animations, the effort fire and the" i] .pf-seg > button:nth-child(3):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="reduce motion" i][data-q*="stills animations, the effort fire and the" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"关闭"; font-size:12.5px; line-height:16px; }
 }
 
@@ -274,23 +274,23 @@
   &::after { content:"选择“自动”时，终端使用方块，编辑器使用竖线。程序也可以切换光标，例如 Shell 在提示符处使用竖线，Vim 根据模式改变形状。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="shape" i][data-q*="auto keeps each place's own, a block in" i] .pf-seg > button:nth-child(1):nth-last-child(5) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="shape" i][data-q*="auto keeps each place's own, a block in" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(5) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"自动"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="shape" i][data-q*="auto keeps each place's own, a block in" i] .pf-seg > button:nth-child(2):nth-last-child(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="shape" i][data-q*="auto keeps each place's own, a block in" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"方块"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="shape" i][data-q*="auto keeps each place's own, a block in" i] .pf-seg > button:nth-child(3):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="shape" i][data-q*="auto keeps each place's own, a block in" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"柔和"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="shape" i][data-q*="auto keeps each place's own, a block in" i] .pf-seg > button:nth-child(4):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="shape" i][data-q*="auto keeps each place's own, a block in" i] .pf-seg > button:nth-of-type(4):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"竖线"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="shape" i][data-q*="auto keeps each place's own, a block in" i] .pf-seg > button:nth-child(5):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="shape" i][data-q*="auto keeps each place's own, a block in" i] .pf-seg > button:nth-of-type(5):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"下划线"; font-size:12.5px; line-height:16px; }
 }
 
@@ -334,27 +334,27 @@
   &::after { content:"光标跳转时留下的效果，可选 Neovide 式拉伸、kitty 式彗尾、火焰、火花或逐渐淡出的残影。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="trail" i][data-q*="what the cursor leaves behind when it" i] .pf-seg > button:nth-child(1):nth-last-child(6) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="trail" i][data-q*="what the cursor leaves behind when it" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(6) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"关闭"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="trail" i][data-q*="what the cursor leaves behind when it" i] .pf-seg > button:nth-child(2):nth-last-child(5) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="trail" i][data-q*="what the cursor leaves behind when it" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(5) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"拉伸"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="trail" i][data-q*="what the cursor leaves behind when it" i] .pf-seg > button:nth-child(3):nth-last-child(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="trail" i][data-q*="what the cursor leaves behind when it" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"彗尾"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="trail" i][data-q*="what the cursor leaves behind when it" i] .pf-seg > button:nth-child(4):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="trail" i][data-q*="what the cursor leaves behind when it" i] .pf-seg > button:nth-of-type(4):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"火焰"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="trail" i][data-q*="what the cursor leaves behind when it" i] .pf-seg > button:nth-child(5):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="trail" i][data-q*="what the cursor leaves behind when it" i] .pf-seg > button:nth-of-type(5):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"火花"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="trail" i][data-q*="what the cursor leaves behind when it" i] .pf-seg > button:nth-child(6):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="trail" i][data-q*="what the cursor leaves behind when it" i] .pf-seg > button:nth-of-type(6):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"残影"; font-size:12.5px; line-height:16px; }
 }
 
@@ -366,23 +366,23 @@
   &::after { content:"程序改变光标形状时播放的效果，例如 Vim 切换模式时从方块变为竖线。光标形状须为自动或允许程序更改。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="pulse" i][data-q*="what the cursor sets off when a program" i] .pf-seg > button:nth-child(1):nth-last-child(5) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="pulse" i][data-q*="what the cursor sets off when a program" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(5) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"关闭"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="pulse" i][data-q*="what the cursor sets off when a program" i] .pf-seg > button:nth-child(2):nth-last-child(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="pulse" i][data-q*="what the cursor sets off when a program" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"波纹"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="pulse" i][data-q*="what the cursor sets off when a program" i] .pf-seg > button:nth-child(3):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="pulse" i][data-q*="what the cursor sets off when a program" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"扩散"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="pulse" i][data-q*="what the cursor sets off when a program" i] .pf-seg > button:nth-child(4):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="pulse" i][data-q*="what the cursor sets off when a program" i] .pf-seg > button:nth-of-type(4):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"方形波纹"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="pulse" i][data-q*="what the cursor sets off when a program" i] .pf-seg > button:nth-child(5):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="pulse" i][data-q*="what the cursor sets off when a program" i] .pf-seg > button:nth-of-type(5):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"方形扩散"; font-size:12.5px; line-height:16px; }
 }
 
@@ -418,11 +418,11 @@
   &::after { content:"终端上方的鼠标指针形状。可单击的链接仍显示为手形。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="pointer" i][data-q*="the mouse pointer over terminals. links a" i] .pf-seg > button:nth-child(1):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="pointer" i][data-q*="the mouse pointer over terminals. links a" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"文本光标"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="pointer" i][data-q*="the mouse pointer over terminals. links a" i] .pf-seg > button:nth-child(2):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="pointer" i][data-q*="the mouse pointer over terminals. links a" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"箭头"; font-size:12.5px; line-height:16px; }
 }
 
@@ -438,19 +438,19 @@
   &::after { content:"调整终端周围的界面布局，可按 Ctrl+Shift+L 切换。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] .pf-seg > button:nth-child(1):nth-last-child(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"侧栏"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] .pf-seg > button:nth-child(2):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"浮动"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] .pf-seg > button:nth-child(3):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"平铺"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] .pf-seg > button:nth-child(4):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] .pf-seg > button:nth-of-type(4):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"工作室"; font-size:12.5px; line-height:16px; }
 }
 
@@ -462,15 +462,15 @@
   &::after { content:"窗口表面的显示效果。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="material" i][data-q*="what the window's surfaces are made of." i] .pf-seg > button:nth-child(1):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="material" i][data-q*="what the window's surfaces are made of." i] .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"液态玻璃"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="material" i][data-q*="what the window's surfaces are made of." i] .pf-seg > button:nth-child(2):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="material" i][data-q*="what the window's surfaces are made of." i] .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"透明"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="material" i][data-q*="what the window's surfaces are made of." i] .pf-seg > button:nth-child(3):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="material" i][data-q*="what the window's surfaces are made of." i] .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"实色"; font-size:12.5px; line-height:16px; }
 }
 
@@ -498,11 +498,11 @@
   &::after { content:"选择区块紧贴排列，或分别显示成独立卡片。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="density" i][data-q*="blocks flush against each other, or each a" i] .pf-seg > button:nth-child(1):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="density" i][data-q*="blocks flush against each other, or each a" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"独立卡片"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="density" i][data-q*="blocks flush against each other, or each a" i] .pf-seg > button:nth-child(2):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="density" i][data-q*="blocks flush against each other, or each a" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"紧凑"; font-size:12.5px; line-height:16px; }
 }
 
@@ -514,11 +514,11 @@
   &::after { content:"将标签页横排在顶部，或在侧栏按会话纵向排列（Ctrl+Shift+\\）。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="tabs" i][data-q*="along the top, or down the side with every" i] .pf-seg > button:nth-child(1):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="tabs" i][data-q*="along the top, or down the side with every" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"顶部"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="tabs" i][data-q*="along the top, or down the side with every" i] .pf-seg > button:nth-child(2):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="tabs" i][data-q*="along the top, or down the side with every" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"侧边"; font-size:12.5px; line-height:16px; }
 }
 
@@ -574,15 +574,15 @@
   &::after { content:"标题栏显示窗格名称以及分屏、浮动、缩放和关闭按钮。可选择始终隐藏、仅分屏时显示或始终显示。底部组件栏未显示目录时，标题栏还显示目录与分支。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="pane headers" i][data-q*="the pane's title with its split, float," i] .pf-seg > button:nth-child(1):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="pane headers" i][data-q*="the pane's title with its split, float," i] .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"从不"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="pane headers" i][data-q*="the pane's title with its split, float," i] .pf-seg > button:nth-child(2):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="pane headers" i][data-q*="the pane's title with its split, float," i] .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"分屏时"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="pane headers" i][data-q*="the pane's title with its split, float," i] .pf-seg > button:nth-child(3):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="pane headers" i][data-q*="the pane's title with its split, float," i] .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"始终"; font-size:12.5px; line-height:16px; }
 }
 
@@ -610,19 +610,19 @@
   &::after { content:"选择组件之间的分隔样式，可使用等距留白、圆角底色、细边框或分隔线。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="widget bar style" i][data-q*="how the bar sets its widgets apart: an even" i] .pf-seg > button:nth-child(1):nth-last-child(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="widget bar style" i][data-q*="how the bar sets its widgets apart: an even" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"留白"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="widget bar style" i][data-q*="how the bar sets its widgets apart: an even" i] .pf-seg > button:nth-child(2):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="widget bar style" i][data-q*="how the bar sets its widgets apart: an even" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"圆角底色"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="widget bar style" i][data-q*="how the bar sets its widgets apart: an even" i] .pf-seg > button:nth-child(3):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="widget bar style" i][data-q*="how the bar sets its widgets apart: an even" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"细边框"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="widget bar style" i][data-q*="how the bar sets its widgets apart: an even" i] .pf-seg > button:nth-child(4):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="widget bar style" i][data-q*="how the bar sets its widgets apart: an even" i] .pf-seg > button:nth-of-type(4):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"分隔线"; font-size:12.5px; line-height:16px; }
 }
 
@@ -646,15 +646,15 @@
   &::after { content:"选择 omp 的对话布局：阅读模式使用居中单栏，时间线按步骤排列，控制台沿用 omp 的终端外观。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="chat style" i][data-q*="how omp's conversation reads: reader in a" i] .pf-seg > button:nth-child(1):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="chat style" i][data-q*="how omp's conversation reads: reader in a" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"阅读模式"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="chat style" i][data-q*="how omp's conversation reads: reader in a" i] .pf-seg > button:nth-child(2):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="chat style" i][data-q*="how omp's conversation reads: reader in a" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"时间线"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="chat style" i][data-q*="how omp's conversation reads: reader in a" i] .pf-seg > button:nth-child(3):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="chat style" i][data-q*="how omp's conversation reads: reader in a" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"控制台"; font-size:12.5px; line-height:16px; }
 }
 
@@ -666,15 +666,15 @@
   &::after { content:"标准和宽屏使用不同宽度的居中栏，全宽则像控制台一样铺满窗格。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="spine width" i][data-q*="how wide spine's column runs: standard" i] .pf-seg > button:nth-child(1):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="spine width" i][data-q*="how wide spine's column runs: standard" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"标准"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="spine width" i][data-q*="how wide spine's column runs: standard" i] .pf-seg > button:nth-child(2):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="spine width" i][data-q*="how wide spine's column runs: standard" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"宽屏"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="spine width" i][data-q*="how wide spine's column runs: standard" i] .pf-seg > button:nth-child(3):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="spine width" i][data-q*="how wide spine's column runs: standard" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"全宽"; font-size:12.5px; line-height:16px; }
 }
 
@@ -686,11 +686,11 @@
   &::after { content:"选择 omp 的 /settings 在窗格上方的窗口中打开，或显示在对话旁边。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="omp settings" i][data-q*="how omp's /settings opens: a window over" i] .pf-seg > button:nth-child(1):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="omp settings" i][data-q*="how omp's /settings opens: a window over" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"窗口"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="omp settings" i][data-q*="how omp's /settings opens: a window over" i] .pf-seg > button:nth-child(2):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="omp settings" i][data-q*="how omp's /settings opens: a window over" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"对话旁边"; font-size:12.5px; line-height:16px; }
 }
 
@@ -742,7 +742,7 @@
   &::after { content:"选择 omp 显示草稿的方式。Markdown 会预览粗体、代码、链接、标题、列表和引用，光标移入时才显示标记。纯文本显示输入的每个字符。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="composer" i][data-q*="how omp's composer shows your draft." i] .pf-seg > button:nth-child(1):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="composer" i][data-q*="how omp's composer shows your draft." i] .pf-seg > button:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"纯文本"; font-size:12.5px; line-height:16px; }
 }
 
@@ -754,15 +754,15 @@
   &::after { content:"带标记模式将标题显示为加粗正文，保留淡色 # 标记。自动模式根据对话样式选择：阅读模式按级别调整标题大小，时间线与控制台使用带标记模式。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="markdown headings" i][data-q*="annotated keeps headings at text size, bold" i] .pf-seg > button:nth-child(1):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="markdown headings" i][data-q*="annotated keeps headings at text size, bold" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"自动"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="markdown headings" i][data-q*="annotated keeps headings at text size, bold" i] .pf-seg > button:nth-child(2):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="markdown headings" i][data-q*="annotated keeps headings at text size, bold" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"带标记"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="markdown headings" i][data-q*="annotated keeps headings at text size, bold" i] .pf-seg > button:nth-child(3):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="markdown headings" i][data-q*="annotated keeps headings at text size, bold" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"按级别调整大小"; font-size:12.5px; line-height:16px; }
 }
 
@@ -782,11 +782,11 @@
   &::after { content:"选择原生界面显示差异的方式。并排模式在窗格足够宽时左右显示修改前后的内容。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="edits" i][data-q*="how native surfaces show diffs. split puts" i] .pf-seg > button:nth-child(1):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="edits" i][data-q*="how native surfaces show diffs. split puts" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"行内"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="edits" i][data-q*="how native surfaces show diffs. split puts" i] .pf-seg > button:nth-child(2):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="edits" i][data-q*="how native surfaces show diffs. split puts" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"并排"; font-size:12.5px; line-height:16px; }
 }
 
@@ -830,15 +830,15 @@
   &::after { content:"选择终端显示可拖动滚动条的时机。自动模式会在滚动时或指针靠近右侧边缘时显示。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="scrollbar" i][data-q*="when terminals show their draggable" i] .pf-seg > button:nth-child(1):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="scrollbar" i][data-q*="when terminals show their draggable" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"自动"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="scrollbar" i][data-q*="when terminals show their draggable" i] .pf-seg > button:nth-child(2):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="scrollbar" i][data-q*="when terminals show their draggable" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"始终"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="scrollbar" i][data-q*="when terminals show their draggable" i] .pf-seg > button:nth-child(3):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="scrollbar" i][data-q*="when terminals show their draggable" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"从不"; font-size:12.5px; line-height:16px; }
 }
 
@@ -1042,11 +1042,11 @@
   &::after { content:"设置提示符栏左右两侧的组件及顺序。各样式共用此列表，可拖动排序或将组件移到另一侧；更改立即应用于所有窗格。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="prompt segments" i][data-q*="what the bar shows, left and right, in" i] .pf-seg > button:nth-child(1):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="prompt segments" i][data-q*="what the bar shows, left and right, in" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"左侧"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="prompt segments" i][data-q*="what the bar shows, left and right, in" i] .pf-seg > button:nth-child(2):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="prompt segments" i][data-q*="what the bar shows, left and right, in" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"右侧"; font-size:12.5px; line-height:16px; }
 }
 
@@ -1070,15 +1070,15 @@
   &::after { content:"vim、tmux 和 SSH 中的程序可通过 OSC 52 复制文本。选择“询问”时先显示待复制内容。程序无法读取剪贴板。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="programs copy to the clipboard" i][data-q*="vim, tmux and programs over ssh copy with" i] .pf-seg > button:nth-child(1):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="programs copy to the clipboard" i][data-q*="vim, tmux and programs over ssh copy with" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"允许"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="programs copy to the clipboard" i][data-q*="vim, tmux and programs over ssh copy with" i] .pf-seg > button:nth-child(2):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="programs copy to the clipboard" i][data-q*="vim, tmux and programs over ssh copy with" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"询问"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="programs copy to the clipboard" i][data-q*="vim, tmux and programs over ssh copy with" i] .pf-seg > button:nth-child(3):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="programs copy to the clipboard" i][data-q*="vim, tmux and programs over ssh copy with" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"从不"; font-size:12.5px; line-height:16px; }
 }
 
@@ -1090,15 +1090,15 @@
   &::after { content:"OSC 8 链接的文字可能与目标地址不同。选择“询问”会在打开前显示地址，选择“从不”会忽略这类链接。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="program links" i][data-q*="osc 8 links, whose text need not show where" i] .pf-seg > button:nth-child(1):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="program links" i][data-q*="osc 8 links, whose text need not show where" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"允许"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="program links" i][data-q*="osc 8 links, whose text need not show where" i] .pf-seg > button:nth-child(2):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="program links" i][data-q*="osc 8 links, whose text need not show where" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"询问"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="program links" i][data-q*="osc 8 links, whose text need not show where" i] .pf-seg > button:nth-child(3):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="program links" i][data-q*="osc 8 links, whose text need not show where" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"从不"; font-size:12.5px; line-height:16px; }
 }
 
@@ -1902,7 +1902,7 @@
   &::after { content:"选择补全关键字时使用的大写或小写形式。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="keyword case" i][data-q*="how completion writes keywords." i] .pf-seg > button:nth-child(2):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="keyword case" i][data-q*="how completion writes keywords." i] .pf-seg > button:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"选择"; font-size:12.5px; line-height:16px; }
 }
 
@@ -2162,19 +2162,19 @@
   &::after { content:"设置 Git 区块工具栏的「拉取」如何整合上游更改。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="pull button" i][data-q*="how the git block toolbar's pull integrates" i] .pf-seg > button:nth-child(1):nth-last-child(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="pull button" i][data-q*="how the git block toolbar's pull integrates" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"仅获取"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="pull button" i][data-q*="how the git block toolbar's pull integrates" i] .pf-seg > button:nth-child(2):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="pull button" i][data-q*="how the git block toolbar's pull integrates" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"优先快进"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="pull button" i][data-q*="how the git block toolbar's pull integrates" i] .pf-seg > button:nth-child(3):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="pull button" i][data-q*="how the git block toolbar's pull integrates" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"仅允许快进"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="pull button" i][data-q*="how the git block toolbar's pull integrates" i] .pf-seg > button:nth-child(4):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="pull button" i][data-q*="how the git block toolbar's pull integrates" i] .pf-seg > button:nth-of-type(4):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"变基"; font-size:12.5px; line-height:16px; }
 }
 
@@ -2526,11 +2526,11 @@
   &::after { content:"适用于侧边标签栏和会话总览。选择「保持当前会话」后，需要双击才会切换；会话切换器（Ctrl+Shift+Space）和收件箱仍会直接切换。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="clicking another session's tab" i][data-q*="in the side tab list and mission control." i] .pf-seg > button:nth-child(1):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="clicking another session's tab" i][data-q*="in the side tab list and mission control." i] .pf-seg > button:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"切换会话"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="clicking another session's tab" i][data-q*="in the side tab list and mission control." i] .pf-seg > button:nth-child(2):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="clicking another session's tab" i][data-q*="in the side tab list and mission control." i] .pf-seg > button:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"保持当前会话"; font-size:12.5px; line-height:16px; }
 }
 
@@ -2558,15 +2558,15 @@
   &::after { content:"关闭区块、标签页或会话时，其中的程序也会退出。选择「程序运行时」仅在命令执行、智能体处理请求或编辑器打开等情况下询问；空闲的 Shell 和智能体直接关闭。锁定的会话始终无法关闭。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="confirm before closing" i][data-q*="closing a block, tab or session ends its" i] .pf-seg > button:nth-child(1):nth-last-child(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="confirm before closing" i][data-q*="closing a block, tab or session ends its" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"从不"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="confirm before closing" i][data-q*="closing a block, tab or session ends its" i] .pf-seg > button:nth-child(2):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="confirm before closing" i][data-q*="closing a block, tab or session ends its" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"程序运行时"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="confirm before closing" i][data-q*="closing a block, tab or session ends its" i] .pf-seg > button:nth-child(3):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="confirm before closing" i][data-q*="closing a block, tab or session ends its" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"总是"; font-size:12.5px; line-height:16px; }
 }
 
@@ -2634,7 +2634,7 @@
   &::after { content:"选择由谁提供“发送到云端”所启动的机器。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="provider" i][data-q*="who runs the machines send to cloud starts" i] .pf-seg > button:nth-child(2):nth-last-child(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="provider" i][data-q*="who runs the machines send to cloud starts" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"自托管"; font-size:12.5px; line-height:16px; }
 }
 
@@ -2702,11 +2702,11 @@
   &::after { content:"选择绘制 Tern 窗口的渲染器。自动模式优先使用显卡，并会避开失去响应的显卡。重启后生效。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="renderer" i][data-q*="what draws tern's windows. automatic uses" i] .pf-seg > button:nth-child(1):nth-last-child(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="renderer" i][data-q*="what draws tern's windows. automatic uses" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"自动"; font-size:12.5px; line-height:16px; }
 }
 
-.pf-row[data-q^="renderer" i][data-q*="what draws tern's windows. automatic uses" i] .pf-seg > button:nth-child(3):nth-last-child(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="renderer" i][data-q*="what draws tern's windows. automatic uses" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"集成显卡"; font-size:12.5px; line-height:16px; }
 }
 
@@ -2730,7 +2730,7 @@
   &::after { content:"每个像素采样多次，使曲线和细线更平滑，同时增加 GPU 负载。采样数不会超过 GPU 支持的上限。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="msaa" i][data-q*="shades every edge at several samples per" i] .pf-seg > button:nth-child(1):nth-last-child(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="msaa" i][data-q*="shades every edge at several samples per" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"关闭"; font-size:12.5px; line-height:16px; }
 }
 
@@ -2742,7 +2742,7 @@
   &::after { content:"限制每秒绘制帧数。降低高刷新率屏幕的帧率可节电。实际帧率取刷新率的整数分频，例如 165 Hz 屏幕设为 60 时实际为 55 FPS。"; font-size:12px; line-height:17px; }
 }
 
-.pf-row[data-q^="frame rate" i][data-q*="most frames a second tern draws. lower uses" i] .pf-seg > button:nth-child(1):nth-last-child(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+.pf-row[data-q^="frame rate" i][data-q*="most frames a second tern draws. lower uses" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
   &::after { content:"跟随屏幕"; font-size:12.5px; line-height:16px; }
 }
 

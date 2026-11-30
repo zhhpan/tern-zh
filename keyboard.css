@@ -1,5 +1,5 @@
 :is(.pf-key,[data-q~="quick_style"],[data-q~="quick_autohide"],[data-q~="terminal_ime"],[data-q~="editor_ime"],[data-q~="keymap"])>.pf-lbl>.t{font-size:var(--kb-ts,13px)!important;line-height:var(--kb-ts,1.5)!important;letter-spacing:var(--kb-ts,inherit)!important}
-:is(.pf-key,[data-q~="quick_style"],[data-q~="quick_autohide"],[data-q~="terminal_ime"],[data-q~="editor_ime"],[data-q~="keymap"])>.pf-lbl>.h{font-size:var(--kb-hs,12px)!important;line-height:var(--kb-hs,1.45)!important;letter-spacing:var(--kb-hs,inherit)!important}
+:is(.pf-key,[data-q~="quick_style"],[data-q~="quick_autohide"],[data-q~="terminal_ime"],[data-q~="editor_ime"],[data-q~="keymap"])>.pf-lbl>.h{max-width:360px!important;font-size:var(--kb-hs,12px)!important;line-height:var(--kb-hs,1.45)!important;letter-spacing:var(--kb-hs,inherit)!important}
 :is(.pf-key,[data-q~="quick_style"],[data-q~="quick_autohide"],[data-q~="terminal_ime"],[data-q~="editor_ime"],[data-q~="keymap"])>.pf-lbl>.t::after{content:var(--kb-name,none);font-size:13.5px;line-height:19px}
 :is(.pf-key,[data-q~="quick_style"],[data-q~="quick_autohide"],[data-q~="terminal_ime"],[data-q~="editor_ime"],[data-q~="keymap"])>.pf-lbl>.h::after{content:var(--kb-help,none);font-size:12px;line-height:17px}
 .pf-row[data-q~="global_hotkey"]{--kb-ts:0px;--kb-name:"显示或隐藏 Tern";--kb-hs:0px;--kb-help:"在任何应用中都可将 Tern 切到前台；若已在前台，则将其隐藏。 · global_hotkey";}
@@ -744,8 +744,8 @@
 .pf-sec:has(.pf-row[data-q~="notebook.move_down"])>.pf-sec-t{font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"笔记本";font-size:12px;line-height:16px;}}
 .pf-sec:has(.pf-row[data-q~="board.move_left"])>.pf-sec-t{font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"看板";font-size:12px;line-height:16px;}}
 .pf-sec:has(.pf-row[data-q~="canvas.toggle_lock"])>.pf-sec-t{font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"画布";font-size:12px;line-height:16px;}}
-.pf-row[data-q~="quick_style"] .pf-seg>button:nth-child(1):nth-last-child(2){font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"下拉式";font-size:12.5px;line-height:16px;}}
-.pf-row[data-q~="quick_style"] .pf-seg>button:nth-child(2):nth-last-child(1){font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"单行式";font-size:12.5px;line-height:16px;}}
+.pf-row[data-q~="quick_style"] .pf-seg>button:nth-of-type(1):nth-last-of-type(2){font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"下拉式";font-size:12.5px;line-height:16px;}}
+.pf-row[data-q~="quick_style"] .pf-seg>button:nth-of-type(2):nth-last-of-type(1){font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"单行式";font-size:12.5px;line-height:16px;}}
 .pf-doc:has(.pf-row[data-q~="keymap"]) .tn-pf-hint{font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"将指针移到命令上，点击 + 录入快捷键，点击键帽上的 × 移除绑定。可依次按多个键组成按键序列，也可单独轻按修饰键，例如连按两次 ⌘。";font-size:12px;line-height:17px;}}
 .pf-key:is([data-q~="global_hotkey"],[data-q~="quick_hotkey"]) .pf-add.rec>.pf-rec{font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"请按快捷键";font-size:11.5px;line-height:17px;}}
 .pf-key:not(:is([data-q~="global_hotkey"],[data-q~="quick_hotkey"])) .pf-add.rec>.pf-rec::before{content:"录入快捷键 · "}
@@ -762,3 +762,14 @@
 .pf-key[data-q~="goto_tab:n"]>.pf-lbl>.h{font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"录入修饰键和数字键，以便按序号切换标签页。 · goto_tab:N";font-size:12px;line-height:17px;}}
 .pf-key[data-q~="goto_tab:n"][data-q*="ctrl+shift+0 shows the tenth."]>.pf-lbl>.h{font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"录入修饰键和数字键，Ctrl+Shift+0 可打开第十个标签页。 · goto_tab:N";font-size:12px;line-height:17px;}}
 .pf-key[data-q~="goto_tab:n"][data-q*="ctrl+b 9 shows the tenth."]>.pf-lbl>.h{font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"录入修饰键和数字键，Ctrl+B 9 可打开第十个标签页。 · goto_tab:N";font-size:12px;line-height:17px;}}
+.pf-row[data-q^="changed shortcuts "]>.pf-lbl>.h{max-width:360px!important}
+.pf-key[data-q~="edit_draft"]{--kb-ts:0px;--kb-name:"在编辑器中打开草稿";}
+.pf-key[data-q~="layout:dock"]{--kb-ts:0px;--kb-name:"停靠布局";}
+.pf-key[data-q~="report_performance"]{--kb-ts:0px;--kb-name:"报告性能问题";}
+.pf-key[data-q~="report_issue"]{--kb-ts:0px;--kb-name:"报告问题或提出功能建议…";}
+.pf-sec:has(.pf-row[data-q~="quick_style"]):has(>.pf-fn) .pf-row[data-q~="quick_style"]{--kb-help:"下拉式从屏幕顶部展开，可拖动边缘调整大小。单行式先在屏幕上方显示一行，并随输出扩展。";}
+.pf-sec:has(.pf-row[data-q~="quick_style"]):has(>.pf-fn)>.pf-fn>p:only-child:has(>.pf-fn-row)>.pf-fn-row{font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"显示样式：";font-size:12px;line-height:16px;}}
+.pf-sec:has(.pf-row[data-q~="quick_style"]):has(>.pf-fn)>.pf-fn>p:only-child:has(>.pf-fn-row){font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"可通过「全局快捷键」中的「快捷终端」或 tern quick 切换显示。 · quick_style";font-size:12px;line-height:16px;}}
+.pf-sec:has(.pf-row[data-q~="terminal_ime"]):has(>.pf-fn) .pf-row[data-q~="terminal_ime"]{--kb-help:"在终端和程序的输入框中支持中日韩等输入法的组合输入。";}
+.pf-sec:has(.pf-row[data-q~="terminal_ime"]):has(>.pf-fn)>.pf-fn>p:only-child:has(>.pf-fn-row)>.pf-fn-row{font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"终端内启用输入法：";font-size:12px;line-height:16px;}}
+.pf-sec:has(.pf-row[data-q~="terminal_ime"]):has(>.pf-fn)>.pf-fn>p:only-child:has(>.pf-fn-row){font-size:0!important;line-height:0!important;letter-spacing:0!important;&::after{content:"关闭后，按当前键盘布局直接输入字符，Android 键盘也会逐键上屏。 · terminal_ime";font-size:12px;line-height:16px;}}

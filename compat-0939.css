@@ -1,0 +1,1583 @@
+/* Tern 0.9.39 sizes the original help by its font size. Give the
+   translated paragraph the available label width when the original is hidden. */
+.pf.sheet .pf-lbl > .h { min-width: 100% !important; }
+
+.pf-row[data-q^="agent opens" i][data-q*="where a new agent block goes." i]:not([data-q*="replace takes the tab's only pane when it" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"新智能体的打开方式"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="agent opens" i][data-q*="where a new agent block goes." i]:not([data-q*="replace takes the tab's only pane when it" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"设置新建智能体区块的位置。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="agent opens" i][data-q*="where a new agent block goes." i]:not([data-q*="replace takes the tab's only pane when it" i]) .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"分屏"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="agent opens" i][data-q*="where a new agent block goes." i]:not([data-q*="replace takes the tab's only pane when it" i]) .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"替换"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="agent opens" i][data-q*="where a new agent block goes." i]:not([data-q*="replace takes the tab's only pane when it" i]) .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"新标签页"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="needs attention" i][data-q*="while tern is in the background, an agent" i]:not([data-q*="clicking it goes to the agent's pane." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"需要处理时通知"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="needs attention" i][data-q*="while tern is in the background, an agent" i]:not([data-q*="clicking it goes to the agent's pane." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"Tern 在后台时，智能体受阻或需要输入会发出系统通知。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="needs attention" i][data-q*="while tern is in the background, an agent" i]:not([data-q*="clicking it goes to the agent's pane." i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"通知"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="open agent commands as acp chats" i][data-q*="typing claude, codex or copilot in a new" i] > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"使用 ACP 对话打开智能体命令"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="open agent commands as acp chats" i][data-q*="typing claude, codex or copilot in a new" i] > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"在新的 Tern Shell 中输入 claude、codex 或 copilot 会打开 Tern 的 ACP 对话。首次使用会询问一次。输入「command claude」可运行 Claude 自带的界面。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="open agent commands as acp chats" i][data-q*="typing claude, codex or copilot in a new" i]) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"ACP 对话"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="show claude's thinking" i][data-q*="claude's chat shows a summary of its" i]:not([data-q*="max_thinking_tokens=0 in the environment" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"显示 Claude 的思考摘要"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="show claude's thinking" i][data-q*="claude's chat shows a summary of its" i]:not([data-q*="max_thinking_tokens=0 in the environment" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"Claude 工作时在对话中显示推理摘要。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="agents" i][data-q*="commands that speak acp over stdio." i]:not([data-q*="environment variables are set in" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"智能体"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="agents" i][data-q*="commands that speak acp over stdio." i]:not([data-q*="environment variables are set in" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"通过标准输入输出（stdio）使用 ACP 的命令。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="agents" i][data-q*="commands that speak acp over stdio." i]:not([data-q*="environment variables are set in" i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"自定义智能体"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="servers" i][data-q*="tools agents get in tern's chat." i]:not([data-q*="environment variables and headers are set" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"服务器"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="servers" i][data-q*="tools agents get in tern's chat." i]:not([data-q*="environment variables and headers are set" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"提供给 Tern 对话中智能体使用的工具。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="servers" i][data-q*="tools agents get in tern's chat." i]:not([data-q*="environment variables and headers are set" i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"MCP 服务器"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]:not([data-q*="beside it, the size of the grid and of code" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"字体"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]:not([data-q*="beside it, the size of the grid and of code" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"终端网格使用的字体，可按优先顺序填写多个。留空时使用 Ioskeley Mono Term。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]:not([data-q*="beside it, the size of the grid and of code" i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"文字"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="code font" i][data-q*="monospace text outside the grid: editors" i] > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"代码字体"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="code font" i][data-q*="monospace text outside the grid: editors" i] > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"适用于终端网格以外的等宽文本，如编辑器和区块内的代码。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="ui font" i][data-q*="the interface's family, or several, most" i]:not([data-q*="beside it, the size of the rest of the" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"界面字体"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="ui font" i][data-q*="the interface's family, or several, most" i]:not([data-q*="beside it, the size of the rest of the" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"界面使用的字体，可按优先顺序填写多个。留空时使用内置的 Geist。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="cell width" i][data-q*="added to each terminal and code column:" i]:not([data-q*="letters keep their size." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"单元格宽度"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="cell width" i][data-q*="added to each terminal and code column:" i]:not([data-q*="letters keep their size." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"为终端和代码的每列增加指定宽度，可输入整数像素（1、-1）或百分比（-7%），类似 Ghostty 的 adjust-cell-width。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="snap text to pixels" i][data-q*="draws every letter on whole pixels, as most" i]:not([data-q*="off places letters at quarter pixels." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"文字对齐像素"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="snap text to pixels" i][data-q*="draws every letter on whole pixels, as most" i]:not([data-q*="off places letters at quarter pixels." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"把字形对齐到整数像素以提升清晰度，字距最多会有半个像素的偏差。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="bell ripple" i][data-q*="a bell also sends a ripple through the" i] > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"响铃涟漪"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="bell ripple" i][data-q*="a bell also sends a ripple through the" i] > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"终端响铃时，从光标位置发出涟漪。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="crt power-off" i][data-q*="closing the window's session switches it" i] > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"显像管关机效果"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="crt power-off" i][data-q*="closing the window's session switches it" i] > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"关闭窗口当前会话时，播放老式显像管关机效果。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="pointer" i][data-q*="the mouse pointer over terminals." i]:not([data-q*="links a click opens still show the hand." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"鼠标指针"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="pointer" i][data-q*="the mouse pointer over terminals." i]:not([data-q*="links a click opens still show the hand." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"终端区域使用的鼠标指针。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="pointer" i][data-q*="the mouse pointer over terminals." i]:not([data-q*="links a click opens still show the hand." i]) .pf-seg > button:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"文本光标"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="pointer" i][data-q*="the mouse pointer over terminals." i]:not([data-q*="links a click opens still show the hand." i]) .pf-seg > button:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"箭头"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"界面布局"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"选择终端周围的界面布局，可按 Ctrl+Shift+L 循环切换。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i]) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"界面样式"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(5) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"侧栏"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"浮动"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"平铺"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] .pf-seg > button:nth-of-type(4):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"工作室"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="layout" i][data-q*="how much chrome frames the terminals" i] .pf-seg > button:nth-of-type(5):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"停靠"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="slide between tabs" i][data-q*="in tiles, tabs sit side by side on an" i] > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"滑动切换标签页"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="slide between tabs" i][data-q*="in tiles, tabs sit side by side on an" i] > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"在平铺模式下，标签页沿一条循环带排列。三指滑动可切到相邻标签页，越过末尾会回到开头。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="system title bar" i][data-q*="the system's title bar and window controls" i]:not([data-q*="some linux desktops (gnome) have none to" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"系统标题栏"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="system title bar" i][data-q*="the system's title bar and window controls" i]:not([data-q*="some linux desktops (gnome) have none to" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"在标签栏上方显示系统标题栏和窗口控件，替代标签栏末尾的 Tern 窗口控件。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="program icons" i][data-q*="icons in place of programs' own on tabs," i]:not([data-q*="a plugin's icon for the same program wins." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"程序图标"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="program icons" i][data-q*="icons in place of programs' own on tabs," i]:not([data-q*="a plugin's icon for the same program wins." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"为标签页、窗格行和停放卡片指定图标。以「程序=图标」填写，例如 codex=provider-openai 或 nvim=sparkle，可按程序名或命令名匹配。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="pane headers" i][data-q*="the pane's title with its split, float," i]:not([data-q*="unless the widget bar holds the directory" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"窗格标题栏"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="pane headers" i][data-q*="the pane's title with its split, float," i]:not([data-q*="unless the widget bar holds the directory" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"显示窗格标题及分屏、浮动、缩放和关闭按钮。可选从不显示、分屏时显示或始终显示。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="pane headers" i][data-q*="the pane's title with its split, float," i]:not([data-q*="unless the widget bar holds the directory" i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"窗格"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="pane headers" i][data-q*="the pane's title with its split, float," i]:not([data-q*="unless the widget bar holds the directory" i]) .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"从不"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="pane headers" i][data-q*="the pane's title with its split, float," i]:not([data-q*="unless the widget bar holds the directory" i]) .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"分屏时"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="pane headers" i][data-q*="the pane's title with its split, float," i]:not([data-q*="unless the widget bar holds the directory" i]) .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"始终"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="dim unfocused panes" i][data-q*="how far panes and blocks without focus" i]:not([data-q*="off, every pane keeps its full contrast." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"淡化未聚焦的窗格"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="dim unfocused panes" i][data-q*="how far panes and blocks without focus" i]:not([data-q*="off, every pane keeps its full contrast." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"分屏时调暗未聚焦的窗格和区块，突出当前焦点。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="chat width" i][data-q*="how wide reader's and spine's column runs:" i] > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"对话宽度"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="chat width" i][data-q*="how wide reader's and spine's column runs:" i] > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"设置阅读和时间线视图中对话列的宽度。可选标准、宽列或铺满窗格。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="chat width" i][data-q*="how wide reader's and spine's column runs:" i] .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"标准"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="chat width" i][data-q*="how wide reader's and spine's column runs:" i] .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"宽屏"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="chat width" i][data-q*="how wide reader's and spine's column runs:" i] .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"全宽"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="welcome intro" i][data-q*="how an empty reader chat opens: a burst of" i] > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"欢迎动画"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="welcome intro" i][data-q*="how an empty reader chat opens: a burst of" i] > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"在空白阅读视图中播放 ASCII 字符、盲文点阵或点阵涟漪。首次输入前会显示 omp 标识。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="expand thoughts" i][data-q*="omp's thoughts stay open in full, in line" i]:not([data-q*="the one in progress keeps its spinner and" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"展开思考过程"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="expand thoughts" i][data-q*="omp's thoughts stay open in full, in line" i]:not([data-q*="the one in progress keeps its spinner and" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"在回答中直接展开 omp 的思考过程，省去用于折叠的「思考」行。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="keep composer open" i][data-q*="omp's composer stays open in full when you" i]:not([data-q*="off, it folds to one row — the session's" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"保持输入区展开"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="keep composer open" i][data-q*="omp's composer stays open in full when you" i]:not([data-q*="off, it folds to one row — the session's" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"切换到其他窗格时，omp 的输入区保持完整展开。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="agents tray" i][data-q*="omp's running subagents and background jobs" i]:not([data-q*="off, they show as before the tray: counts" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"智能体托盘"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="agents tray" i][data-q*="omp's running subagents and background jobs" i]:not([data-q*="off, they show as before the tray: counts" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"在输入区上方用卡片显示 omp 正在运行的子智能体和后台任务。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="composer" i][data-q*="how omp's composer shows your draft." i]:not([data-q*="markdown styles it as it will read, as" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"输入区"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="composer" i][data-q*="how omp's composer shows your draft." i]:not([data-q*="markdown styles it as it will read, as" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"设置 omp 输入区如何显示草稿。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="composer" i][data-q*="how omp's composer shows your draft." i]:not([data-q*="markdown styles it as it will read, as" i]) .pf-seg > button:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"纯文本"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="markdown headings" i][data-q*="annotated keeps headings at text size, bold" i]:not([data-q*="automatic follows the chat style: sized in" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"Markdown 标题"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="markdown headings" i][data-q*="annotated keeps headings at text size, bold" i]:not([data-q*="automatic follows the chat style: sized in" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"「加标记」以普通字号和粗体显示标题，并保留淡色的 # 标记，类似 omp 的终端视图。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="markdown headings" i][data-q*="annotated keeps headings at text size, bold" i]:not([data-q*="automatic follows the chat style: sized in" i]) .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"自动"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="markdown headings" i][data-q*="annotated keeps headings at text size, bold" i]:not([data-q*="automatic follows the chat style: sized in" i]) .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"带标记"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="markdown headings" i][data-q*="annotated keeps headings at text size, bold" i]:not([data-q*="automatic follows the chat style: sized in" i]) .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"按级别调整大小"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="wrap code" i][data-q*="long lines in code blocks and code in" i]:not([data-q*="off, they stay on one line and the block" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"代码换行"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="wrap code" i][data-q*="long lines in code blocks and code in" i]:not([data-q*="off, they stay on one line and the block" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"代码块和回复中的长代码行按对话宽度换行。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="edits" i][data-q*="how native surfaces show diffs." i]:not([data-q*="split puts old and new side by side when" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"编辑差异"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="edits" i][data-q*="how native surfaces show diffs." i]:not([data-q*="split puts old and new side by side when" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"选择原生程序如何显示代码差异。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="edits" i][data-q*="how native surfaces show diffs." i]:not([data-q*="split puts old and new side by side when" i]) .pf-seg > button:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"行内"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="edits" i][data-q*="how native surfaces show diffs." i]:not([data-q*="split puts old and new side by side when" i]) .pf-seg > button:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"分屏"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="smooth scrolling" i][data-q*="ease mouse-wheel steps in terminals, files," i]:not([data-q*="off, scrolling is immediate and terminals" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"平滑滚动"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="smooth scrolling" i][data-q*="ease mouse-wheel steps in terminals, files," i]:not([data-q*="off, scrolling is immediate and terminals" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"让终端、文件、列表和画布里的鼠标滚轮滚动更平滑。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="smooth scrolling" i][data-q*="ease mouse-wheel steps in terminals, files," i]:not([data-q*="off, scrolling is immediate and terminals" i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"滚动"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="elastic overscroll" i][data-q*="stretch and spring back when scrolling past" i]:not([data-q*="off, scrolling stops at the edge." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"弹性滚动"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="elastic overscroll" i][data-q*="stretch and spring back when scrolling past" i]:not([data-q*="off, scrolling stops at the edge." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"在终端、文件、列表和画布中滚过边界时，内容会拉伸回弹。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="scrollbar" i][data-q*="when terminals show their draggable" i]:not([data-q*="automatic shows it while scrolling or when" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"滚动条"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="scrollbar" i][data-q*="when terminals show their draggable" i]:not([data-q*="automatic shows it while scrolling or when" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"设置终端何时显示可拖动的滚动条。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="scrollbar" i][data-q*="when terminals show their draggable" i]:not([data-q*="automatic shows it while scrolling or when" i]) .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"自动"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="scrollbar" i][data-q*="when terminals show their draggable" i]:not([data-q*="automatic shows it while scrolling or when" i]) .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"始终"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="scrollbar" i][data-q*="when terminals show their draggable" i]:not([data-q*="automatic shows it while scrolling or when" i]) .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"从不"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="scrollback" i][data-q*="lines each terminal keeps, compressed in" i]:not([data-q*="crash recovery saves each terminal's newest" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"回滚缓冲区"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="scrollback" i][data-q*="lines each terminal keeps, compressed in" i]:not([data-q*="crash recovery saves each terminal's newest" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"各终端保留的行数，压缩后存于会话守护进程和当前窗口的内存中。减少行数会立即释放最早的内容，「清空」会释放全部内容。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="native program surfaces" i][data-q*="programs that speak the tern surface" i]:not([data-q*="off, they draw in cells." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"原生程序界面"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="native program surfaces" i][data-q*="programs that speak the tern surface" i]:not([data-q*="off, they draw in cells." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"使用 Tern 界面协议的程序（如 omp）可以绘制原生界面。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native program surfaces" i][data-q*="programs that speak the tern surface" i]:not([data-q*="off, they draw in cells." i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"程序"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="fold output longer than" i][data-q*="a command's longer output folds to its" i]:not([data-q*="never: every line stays." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"折叠较长的输出"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="fold output longer than" i][data-q*="a command's longer output folds to its" i]:not([data-q*="never: every line stays." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"命令完成后把较长的输出折叠为首尾数行。每条命令最多保留这里指定的行数，或回滚缓冲区的八分之一，取较大值。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="native composer editing" i][data-q*="select with shift and the arrows or by" i]:not([data-q*="off, or in vim mode, every key goes to the" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"原生输入区编辑"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="native composer editing" i][data-q*="select with shift and the arrows or by" i]:not([data-q*="off, or in vim mode, every key goes to the" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"在 omp 输入区用 Shift 加方向键或拖动选择文本，可直接覆盖，或使用 Ctrl+X、Ctrl+C、Ctrl+A。Ctrl+Z 执行撤销。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="autocorrect in chat" i][data-q*="the keyboard corrects words and suggests" i]:not([data-q*="off, what you type goes in as typed." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"对话输入自动更正"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="autocorrect in chat" i][data-q*="the keyboard corrects words and suggests" i]:not([data-q*="off, what you type goes in as typed." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"在 omp 和智能体的对话输入区自动更正单词并预测下一词。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="native prompt" i][data-q*="tern draws the shell's prompt line itself" i]:not([data-q*="applies to new blocks." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"原生提示符"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="native prompt" i][data-q*="tern draws the shell's prompt line itself" i]:not([data-q*="applies to new blocks." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"Tern 直接绘制 Shell 提示符（zsh、bash、fish、nushell 和 PowerShell），调整窗口时不会换行或出现残影。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i][data-q*="tern draws the shell's prompt line itself" i]:not([data-q*="applies to new blocks." i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"提示符"; font-size:12px; line-height:16px; }
+}
+
+.pf-row:has(.tn-ps[role=radiogroup][aria-label="Start from"])[data-q*="where the parts below start." i]:not([data-q*="picking a preset puts every part back to" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"起始预设"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row:has(.tn-ps[role=radiogroup][aria-label="Start from"])[data-q*="where the parts below start." i]:not([data-q*="picking a preset puts every part back to" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"选择下方各项的起始预设。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row:has(.tn-ps[role=radiogroup][aria-label="Shape"])[data-q*="how blocks end and divide." i]:not([data-q*="applies to block fill." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"形状"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row:has(.tn-ps[role=radiogroup][aria-label="Shape"])[data-q*="how blocks end and divide." i]:not([data-q*="applies to block fill." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"区块的末端和分隔处采用的形状。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row:has(.tn-ps[role=radiogroup][aria-label="Line end"])[data-q*="the frame's right ends, down the right edge." i]:not([data-q*="applies with a frame." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"边框右端"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row:has(.tn-ps[role=radiogroup][aria-label="Line end"])[data-q*="the frame's right ends, down the right edge." i]:not([data-q*="applies with a frame." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"设置右边缘的边框末端形状。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row:has(.tn-ps[role=radiogroup][aria-label="Separators"])[data-q*="what goes between segments." i]:not([data-q*="applies to text fill." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"分隔符"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row:has(.tn-ps[role=radiogroup][aria-label="Separators"])[data-q*="what goes between segments." i]:not([data-q*="applies to text fill." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"设置提示符组件之间使用的分隔符。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="prompt segments" i][data-q*="what the bar shows, left and right, in" i]:not([data-q*="drag to reorder or move a segment to the" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"提示符组件"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="prompt segments" i][data-q*="what the bar shows, left and right, in" i]:not([data-q*="drag to reorder or move a segment to the" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"按顺序设置提示栏左右两侧的内容，每种样式各有一套。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="prompt segments" i][data-q*="what the bar shows, left and right, in" i]:not([data-q*="drag to reorder or move a segment to the" i]) .pf-seg > button:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"左侧"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="prompt segments" i][data-q*="what the bar shows, left and right, in" i]:not([data-q*="drag to reorder or move a segment to the" i]) .pf-seg > button:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"右侧"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="collapse past prompts" i][data-q*="earlier prompts shrink to their prompt" i]:not([data-q*="off keeps a dim copy of each bar." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"收起历史提示符"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="collapse past prompts" i][data-q*="earlier prompts shrink to their prompt" i]:not([data-q*="off keeps a dim copy of each bar." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"历史提示符只显示提示字符，效果类似 powerlevel10k 的 transient prompt。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="programs copy to the clipboard" i][data-q*="vim, tmux and programs over ssh copy with" i]:not([data-q*="programs never read the clipboard." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"程序写入剪贴板"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="programs copy to the clipboard" i][data-q*="vim, tmux and programs over ssh copy with" i]:not([data-q*="programs never read the clipboard." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"vim、tmux 和通过 SSH 运行的程序使用 OSC 52 复制内容。「询问」会先显示程序要复制的内容。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="programs copy to the clipboard" i][data-q*="vim, tmux and programs over ssh copy with" i]:not([data-q*="programs never read the clipboard." i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"安全"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="programs copy to the clipboard" i][data-q*="vim, tmux and programs over ssh copy with" i]:not([data-q*="programs never read the clipboard." i]) .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"允许"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="programs copy to the clipboard" i][data-q*="vim, tmux and programs over ssh copy with" i]:not([data-q*="programs never read the clipboard." i]) .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"询问"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="programs copy to the clipboard" i][data-q*="vim, tmux and programs over ssh copy with" i]:not([data-q*="programs never read the clipboard." i]) .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"从不"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="reopen databases on restore" i][data-q*="restored database blocks open their file at" i]:not([data-q*="off, they wait for open." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"恢复时重新打开数据库"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="reopen databases on restore" i][data-q*="restored database blocks open their file at" i]:not([data-q*="off, they wait for open." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"恢复的数据库区块会立即打开对应文件。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="file types" i][data-q*="what the open and save dialogs offer before" i]:not([data-q*="patterns are separated by spaces." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"文件类型"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="file types" i][data-q*="what the open and save dialogs offer before" i]:not([data-q*="patterns are separated by spaces." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"设置打开和保存对话框在「所有文件」之前提供哪些文件类型。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="file types" i][data-q*="what the open and save dialogs offer before" i]:not([data-q*="patterns are separated by spaces." i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"数据库文件类型"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="font" i][data-q*="the grid's font family." i]:not([data-q*="empty uses tern's monospace face." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"字体"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="font" i][data-q*="the grid's font family." i]:not([data-q*="empty uses tern's monospace face." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"查询结果网格使用的字体。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the grid's font family." i]:not([data-q*="empty uses tern's monospace face." i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"数据浏览器"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="null cells" i][data-q*="text and background, as #rrggbb." i]:not([data-q*="empty keeps the theme's." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"NULL 单元格"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="null cells" i][data-q*="text and background, as #rrggbb." i]:not([data-q*="empty keeps the theme's." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"文本颜色和背景色，格式为 #rrggbb。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="null cells" i][data-q*="text and background, as #rrggbb." i]:not([data-q*="empty keeps the theme's." i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"单元格颜色"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="blob cells" i][data-q*="text and background, as #rrggbb." i]:not([data-q*="empty keeps the theme's." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"BLOB 单元格"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="blob cells" i][data-q*="text and background, as #rrggbb." i]:not([data-q*="empty keeps the theme's." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"文本颜色和背景色，格式为 #rrggbb。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="regular cells" i][data-q*="text and background, as #rrggbb." i]:not([data-q*="empty keeps the theme's." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"普通单元格"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="regular cells" i][data-q*="text and background, as #rrggbb." i]:not([data-q*="empty keeps the theme's." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"文本颜色和背景色，格式为 #rrggbb。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="formatted cells" i][data-q*="text and background, as #rrggbb." i]:not([data-q*="empty keeps the theme's." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"格式化单元格"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="formatted cells" i][data-q*="text and background, as #rrggbb." i]:not([data-q*="empty keeps the theme's." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"文本颜色和背景色，格式为 #rrggbb。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="font" i][data-q*="the sql editor's font family." i]:not([data-q*="empty uses tern's monospace face." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"字体"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="font" i][data-q*="the sql editor's font family." i]:not([data-q*="empty uses tern's monospace face." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"SQL 编辑器使用的字体。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the sql editor's font family." i]:not([data-q*="empty uses tern's monospace face." i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"SQL 编辑器"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="indent with tabs" i][data-q*="tab inserts a tab." i]:not([data-q*="off, it inserts spaces." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"用 Tab 字符缩进"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="indent with tabs" i][data-q*="tab inserts a tab." i]:not([data-q*="off, it inserts spaces." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"按 Tab 键插入制表符。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="side-by-side results" i][data-q*="the editor and its results sit side by side." i]:not([data-q*="off, results go below." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"并排显示结果"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="side-by-side results" i][data-q*="the editor and its results sit side by side." i]:not([data-q*="off, results go below." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"编辑器和查询结果并排显示。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="allow load_extension from sql" i][data-q*="sql may load extension libraries itself." i]:not([data-q*="only turn on for databases you trust." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"允许 SQL 调用 load_extension"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="allow load_extension from sql" i][data-q*="sql may load extension libraries itself." i]:not([data-q*="only turn on for databases you trust." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"允许 SQL 语句加载扩展库。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="python interpreter on this machine" i][data-q*="the python this machine's notebooks'" i]:not([data-q*="empty picks one for each notebook." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"本机 Python 解释器"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="python interpreter on this machine" i][data-q*="the python this machine's notebooks'" i]:not([data-q*="empty picks one for each notebook." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"本机笔记本的内核使用此 Python，笔记本单独指定时使用其设置。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="python interpreter on this machine" i][data-q*="the python this machine's notebooks'" i]:not([data-q*="empty picks one for each notebook." i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"内核"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="wrap code" i][data-q*="long lines in code cells wrap." i]:not([data-q*="markdown cells always wrap." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"代码换行"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="wrap code" i][data-q*="long lines in code cells wrap." i]:not([data-q*="markdown cells always wrap." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"代码单元格中的长行自动换行。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="figure format" i][data-q*="how matplotlib figures render: png, sharp" i]:not([data-q*="applies to kernels started after the change." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"图形格式"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="figure format" i][data-q*="how matplotlib figures render: png, sharp" i]:not([data-q*="applies to kernels started after the change." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"选择 matplotlib 图形的渲染格式，包括 PNG、适用于 Retina 屏幕的高清 PNG 和矢量 SVG。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="interactive html outputs" i][data-q*="outputs with scripts (plotly, bokeh," i]:not([data-q*="off, they show statically." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"交互式 HTML 输出"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="interactive html outputs" i][data-q*="outputs with scripts (plotly, bokeh," i]:not([data-q*="off, they show statically." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"在网页视图中运行含脚本的输出，例如 Plotly、Bokeh 和小部件的 HTML。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="model" i][data-q*="the omp model carly thinks with: a role" i]:not([data-q*="she runs on your omp's sign-ins." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"模型"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="model" i][data-q*="the omp model carly thinks with: a role" i]:not([data-q*="she runs on your omp's sign-ins." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"Carly 用于思考的 omp 模型。可填写角色（如 @smol、@default）或模型名称。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="model" i][data-q*="the omp model carly thinks with: a role" i]:not([data-q*="she runs on your omp's sign-ins." i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"智能体"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="voice" i][data-q*="the realtime voice the microphone talks to" i]:not([data-q*="empty uses omp's. voice needs omp signed in" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"语音"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="voice" i][data-q*="the realtime voice the microphone talks to" i]:not([data-q*="empty uses omp's. voice needs omp signed in" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"麦克风对话使用的实时语音。Codex 支持 arbor、breeze、cove、ember、juniper、maple、sol、spruce、vale。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="voice" i][data-q*="the realtime voice the microphone talks to" i]:not([data-q*="empty uses omp's. voice needs omp signed in" i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"语音"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="start with voice" i][data-q*="opening carly turns the microphone on, so" i]:not([data-q*="either way, the microphone or ↵ in an empty" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"打开时启用语音"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="start with voice" i][data-q*="opening carly turns the microphone on, so" i]:not([data-q*="either way, the microphone or ↵ in an empty" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"打开 Carly 时开启麦克风，以便立即对话。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="every" i][data-q*="carly goes through heartbeat.md this often" i]:not([data-q*="nothing runs while the checklist is empty." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"检查间隔"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="every" i][data-q*="carly goes through heartbeat.md this often" i]:not([data-q*="nothing runs while the checklist is empty." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"Carly 按此间隔检查 HEARTBEAT.md，只在需要你处理时通知。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="every" i][data-q*="carly goes through heartbeat.md this often" i]:not([data-q*="nothing runs while the checklist is empty." i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"定时任务"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="model" i][data-q*="runs through omp with its sign-ins: an omp" i]:not([data-q*="empty uses omp's commit role, else its smol" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"模型"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="model" i][data-q*="runs through omp with its sign-ins: an omp" i]:not([data-q*="empty uses omp's commit role, else its smol" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"通过 omp 及其登录状态运行，输入 omp 模型或角色。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="model" i][data-q*="runs through omp with its sign-ins: an omp" i]:not([data-q*="empty uses omp's commit role, else its smol" i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"AI 助手"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="load plugins" i][data-q*="plugins in the plugins folder add blocks," i]:not([data-q*="off loads none." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"加载插件"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="load plugins" i][data-q*="plugins in the plugins folder add blocks," i]:not([data-q*="off loads none." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"插件目录中的插件可以添加区块、命令视图、命令和样式。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="load plugins" i][data-q*="plugins in the plugins folder add blocks," i]:not([data-q*="off loads none." i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"插件"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="show in the system tray" i][data-q*="while the daemon runs, tern's icon in the" i]:not([data-q*="stop sessions is there too." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"在系统托盘显示"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="show in the system tray" i][data-q*="while the daemon runs, tern's icon in the" i]:not([data-q*="stop sessions is there too." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"会话守护进程运行时，Tern 托盘图标会显示正在运行及需要处理的事项，可用来打开 Tern、新窗口或保留的窗口。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="clicking another session's tab" i][data-q*="in the side tab list and mission control." i]:not([data-q*="stay keeps this session until a double" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"点击其他会话的标签页"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="clicking another session's tab" i][data-q*="in the side tab list and mission control." i]:not([data-q*="stay keeps this session until a double" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"适用于侧边标签列表和任务总览。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="clicking another session's tab" i][data-q*="in the side tab list and mission control." i]:not([data-q*="stay keeps this session until a double" i]) .pf-seg > button:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"切换会话"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="clicking another session's tab" i][data-q*="in the side tab list and mission control." i]:not([data-q*="stay keeps this session until a double" i]) .pf-seg > button:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"保持当前会话"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="reconnect to remote hosts" i][data-q*="hosts the last window used attach again in" i]:not([data-q*="off, they stay saved: settings › hosts" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"重新连接远程主机"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="reconnect to remote hosts" i][data-q*="hosts the last window used attach again in" i]:not([data-q*="off, they stay saved: settings › hosts" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"在后台重新连接上次关闭的窗口所使用的主机。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="reconnect to remote hosts" i][data-q*="hosts the last window used attach again in" i]:not([data-q*="off, they stay saved: settings › hosts" i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"启动时"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="confirm before closing" i][data-q*="closing a block, tab or session ends its" i]:not([data-q*="running programs asks only when one is busy" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"关闭前确认"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="confirm before closing" i][data-q*="closing a block, tab or session ends its" i]:not([data-q*="running programs asks only when one is busy" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"关闭区块、标签页或会话会结束其中的程序。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="confirm before closing" i][data-q*="closing a block, tab or session ends its" i]:not([data-q*="running programs asks only when one is busy" i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"关闭会话"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="confirm before closing" i][data-q*="closing a block, tab or session ends its" i]:not([data-q*="running programs asks only when one is busy" i]) .pf-seg > button:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"从不"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="confirm before closing" i][data-q*="closing a block, tab or session ends its" i]:not([data-q*="running programs asks only when one is busy" i]) .pf-seg > button:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"程序运行时"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="confirm before closing" i][data-q*="closing a block, tab or session ends its" i]:not([data-q*="running programs asks only when one is busy" i]) .pf-seg > button:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"总是"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="close empty sessions" i][data-q*="a session closes once its last tab closes" i]:not([data-q*="locked sessions, sessions with parked panes" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"关闭空会话"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="close empty sessions" i][data-q*="a session closes once its last tab closes" i]:not([data-q*="locked sessions, sessions with parked panes" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"最后一个标签页关闭或移走后结束该会话，窗口返回前一个会话。开启时会立即关闭现有的空会话。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="share sessions" i][data-q*="let tern web serve offer the sessions on" i]:not([data-q*="off, it refuses to start; connecting to" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"共享会话"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="share sessions" i][data-q*="let tern web serve offer the sessions on" i]:not([data-q*="off, it refuses to start; connecting to" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"允许 tern web serve 将本机的会话提供给浏览器访问。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="share sessions" i][data-q*="let tern web serve offer the sessions on" i]:not([data-q*="off, it refuses to start; connecting to" i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"共享"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="connection notices" i][data-q*="say when a remote host can't be reached or" i]:not([data-q*="off, or for a host you quiet with its bell," i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"连接通知"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="connection notices" i][data-q*="say when a remote host can't be reached or" i]:not([data-q*="off, or for a host you quiet with its bell," i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"远程主机不可达或连接中断时发出通知。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="connection notices" i][data-q*="say when a remote host can't be reached or" i]:not([data-q*="off, or for a host you quiet with its bell," i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"通知"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="send my model sign-ins" i][data-q*="so agents on the machine use your models." i]:not([data-q*="providers that rotate sign-in tokens may" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"同步模型登录凭据"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="send my model sign-ins" i][data-q*="so agents on the machine use your models." i]:not([data-q*="providers that rotate sign-in tokens may" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"让目标主机上的智能体能够使用你的模型。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="renderer" i][data-q*="what draws tern's windows." i]:not([data-q*="automatic uses the graphics card and stops" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"渲染器"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="renderer" i][data-q*="what draws tern's windows." i]:not([data-q*="automatic uses the graphics card and stops" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"选择绘制 Tern 窗口的渲染器。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="renderer" i][data-q*="what draws tern's windows." i]:not([data-q*="automatic uses the graphics card and stops" i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"渲染"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="renderer" i][data-q*="what draws tern's windows." i]:not([data-q*="automatic uses the graphics card and stops" i]) .pf-seg > button:nth-of-type(1):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"自动"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="renderer" i][data-q*="what draws tern's windows." i]:not([data-q*="automatic uses the graphics card and stops" i]) .pf-seg > button:nth-of-type(3):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"集成 GPU"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="anti-aliasing" i][data-q*="smooth edges on shapes, borders and strokes." i]:not([data-q*="text keeps its own smoothing." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"抗锯齿"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="anti-aliasing" i][data-q*="smooth edges on shapes, borders and strokes." i]:not([data-q*="text keeps its own smoothing." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"平滑形状、边框和线条的边缘。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="msaa" i][data-q*="shades every edge at several samples per" i]:not([data-q*="lowered to what the gpu supports." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"每个像素在边缘进行多次采样，使曲线和细线更平滑，但增加 GPU 负载。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="msaa" i][data-q*="shades every edge at several samples per" i]:not([data-q*="lowered to what the gpu supports." i]) .pf-seg > button:nth-of-type(1):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"关闭"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="frame rate" i][data-q*="most frames a second tern draws." i]:not([data-q*="lower uses less power on fast displays; it" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"帧率上限"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="frame rate" i][data-q*="most frames a second tern draws." i]:not([data-q*="lower uses less power on fast displays; it" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"限制 Tern 每秒绘制的最大帧数。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="frame rate" i][data-q*="most frames a second tern draws." i]:not([data-q*="lower uses less power on fast displays; it" i]) .pf-seg > button:nth-of-type(1):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"跟随屏幕"; font-size:12.5px; line-height:16px; }
+}
+
+.pf-row[data-q^="vsync" i][data-q*="frames wait for the display's refresh." i]:not([data-q*="off shows each one at once: a little" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"帧等待显示器刷新后再显示。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="settings.json" i][data-q*="the settings changed from their defaults," i]:not([data-q*="reload applies edits made by hand." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"以 JSON 显示与默认值不同的设置。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="settings.json" i][data-q*="the settings changed from their defaults," i]:not([data-q*="reload applies edits made by hand." i])) > .pf-sec-t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"设置文件"; font-size:12px; line-height:16px; }
+}
+
+.pf-row[data-q^="send crash reports" i][data-q*="when tern crashes, send the error, recent" i]:not([data-q*="reports also stay in the logs folder." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"发送崩溃报告"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="send crash reports" i][data-q*="when tern crashes, send the error, recent" i]:not([data-q*="reports also stay in the logs folder." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"Tern 崩溃时向 Stencil 发送错误、最近的日志，以及系统和 GPU 详情。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="themes folder" i][data-q*="css themes here (name.css, each built on" i]:not([data-q*="make the folder if it is missing." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"主题目录"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="themes folder" i][data-q*="css themes here (name.css, each built on" i]:not([data-q*="make the folder if it is missing." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"这里的 NAME.css 可在其他主题基础上定义新主题，与内置主题一起显示。编辑后会自动更新。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="syntaxes folder" i][data-q*="sublime syntaxes here (name.sublime-syntax)" i]:not([data-q*="make the folder if it is missing; changes" i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"语法定义目录"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="syntaxes folder" i][data-q*="sublime syntaxes here (name.sublime-syntax)" i]:not([data-q*="make the folder if it is missing; changes" i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"这里的 NAME.sublime-syntax 可为更多语言启用语法高亮，或替换内置定义。"; font-size:12px; line-height:17px; }
+}
+
+.pf-row[data-q^="omp folder" i][data-q*="where tern reads omp's theme choice" i]:not([data-q*="empty uses the folder omp itself would." i]) > .pf-lbl > .t { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"omp 目录"; font-size:13.5px; line-height:19px; }
+}
+
+.pf-row[data-q^="omp folder" i][data-q*="where tern reads omp's theme choice" i]:not([data-q*="empty uses the folder omp itself would." i]) > .pf-lbl > .h { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"Tern 从此目录读取 config.yml 中的 omp 主题设置和 themes/ 中的主题，并跟随文件更新。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="agent opens" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"新智能体的打开方式"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="agent opens" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：选择「替换」时，只有当前标签页仅有一个空闲 Shell 窗格才会原位替换，其他情况下会分屏。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="needs attention" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"需要处理时通知"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="needs attention" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：点击通知可跳到该智能体的窗格。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="show claude's thinking" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"显示 Claude 的思考摘要"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="show claude's thinking" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：将环境变量 MAX_THINKING_TOKENS 设为 0 可关闭思考。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="agents" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"智能体"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="agents" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：在 settings.json 中设置环境变量。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="servers" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"服务器"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="servers" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：在 settings.json 中设置环境变量和请求头，${VAR} 读取环境变量。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(7) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"字体"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(7) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：右侧的字号同时用于终端网格、编辑器、差异和对话中的代码。Ctrl+Shift+= 和 Ctrl+Shift+− 同时调整它和界面字号。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(6) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"代码字体"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(6) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：留空时，编辑器跟随「字体」，其余界面使用内置的 Ioskeley Mono Term。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(5) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"界面字体"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(5) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：右侧控制标签页、菜单、区块和设置等界面文字的字号。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(4) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"单元格宽度"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：字形大小保持原样。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]) > .pf-fn > p:nth-of-type(5):nth-last-of-type(3) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"文字对齐像素"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]) > .pf-fn > p:nth-of-type(5):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时，字形可定位到四分之一像素。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]) > .pf-fn > p:nth-of-type(6):nth-last-of-type(2) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"响铃涟漪"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]) > .pf-fn > p:nth-of-type(6):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时，窗格边缘会闪烁。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]) > .pf-fn > p:nth-of-type(7):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"显像管关机效果"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the terminal grid's family, or several," i]) > .pf-fn > p:nth-of-type(7):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时使用淡出效果。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="pointer" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"鼠标指针"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="pointer" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：可点击的链接仍显示手形指针。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="slide between tabs" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(3) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"滑动切换标签页"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="slide between tabs" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：点击或按键时始终立即切换。关闭后，滑动也会立即切换。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="slide between tabs" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(2) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"系统标题栏"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="slide between tabs" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：部分 Linux 桌面环境（如 GNOME）没有可用的系统标题栏。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="slide between tabs" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"程序图标"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="slide between tabs" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：同一程序优先使用插件指定的图标。此项对应 settings.json 中的 program_icons。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="pane headers" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(2) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"窗格标题栏"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="pane headers" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：如果组件栏没有「目录」组件，标题栏也会显示目录和分支。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="pane headers" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"淡化未聚焦的窗格"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="pane headers" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时，所有窗格都保持完整对比度。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(8) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"欢迎动画"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(8) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：选择「随机」时，每次启动 Tern 会随机选取一种效果。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(7) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"展开思考过程"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(7) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：进行中的思考仍会显示进度动画和计时。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(6) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"保持输入区展开"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(6) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时，输入区折叠为一行，显示会话名称、未发送的草稿和用量，为对话留出空间。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(5) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"智能体托盘"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(5) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时，输入区上方只显示正在运行的智能体和任务数，点击数字打开相应列表。正在运行的会话会立即切换。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(5):nth-last-of-type(4) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"输入区"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(5):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：Markdown 像 Notion 一样直接显示粗体、代码、链接、标题、列表和引用，光标移到对应位置才显示标记。纯文本按输入内容逐字显示。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(6):nth-last-of-type(3) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"Markdown 标题"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(6):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：「自动」跟随对话样式：阅读视图按标题级别调整字号，时间线和控制台视图使用标记。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(7):nth-last-of-type(2) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"代码换行"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(7):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时保持单行，代码块可横向滚动。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(8):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"编辑差异"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="welcome intro" i]) > .pf-fn > p:nth-of-type(8):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：窗格足够宽时，「分屏」将旧内容和新内容并排显示。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="smooth scrolling" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(4) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"平滑滚动"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="smooth scrolling" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时立即滚动，终端按整行滚动。触控板仍跟随手指，自行处理鼠标事件的程序仍使用自己的滚动方式。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="smooth scrolling" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(3) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"弹性滚动"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="smooth scrolling" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时在边缘停止。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="smooth scrolling" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(2) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"滚动条"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="smooth scrolling" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：「自动」在滚动中或指针靠近右边缘时显示滚动条。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="smooth scrolling" i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"回滚缓冲区"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="smooth scrolling" i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：崩溃恢复会保留每个终端最新的 2 MiB。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native program surfaces" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(4) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"原生程序界面"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native program surfaces" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时，程序在终端网格中绘制。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native program surfaces" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(3) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"折叠较长的输出"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native program surfaces" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：选择「从不」会保留所有行。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native program surfaces" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(2) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"原生输入区编辑"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native program surfaces" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭或处于 Vim 模式时，所有按键都交给程序。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native program surfaces" i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"对话输入自动更正"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native program surfaces" i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时按原样输入。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(7) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"原生提示符"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(7) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：对新建区块生效。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(6) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"起始预设"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(6) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：选择预设会将下方各项恢复为该预设的设置。p10k 配置仅在 zsh 运行 powerlevel10k 时接管。其他预设可直接用于 zsh、bash、fish、nushell 和 PowerShell。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(5) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"形状"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(5) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：使用区块填充时生效。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(4) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"边框右端"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：启用边框时生效。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i]) > .pf-fn > p:nth-of-type(5):nth-last-of-type(3) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"分隔符"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i]) > .pf-fn > p:nth-of-type(5):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：使用文本填充时生效。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i]) > .pf-fn > p:nth-of-type(6):nth-last-of-type(2) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"提示符组件"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i]) > .pf-fn > p:nth-of-type(6):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：拖动组件可调整顺序或移到另一侧，对所有窗格立即生效。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i]) > .pf-fn > p:nth-of-type(7):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"收起历史提示符"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="native prompt" i]) > .pf-fn > p:nth-of-type(7):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时，每条历史提示栏保留一份淡化的副本。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="programs copy to the clipboard" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"程序写入剪贴板"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="programs copy to the clipboard" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：程序无法读取剪贴板。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="reopen databases on restore" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"恢复时重新打开数据库"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="reopen databases on restore" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时等待你选择「打开」。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="file types" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"文件类型"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="file types" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：用空格分隔匹配模式。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the grid's font family." i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"字体"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the grid's font family." i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：留空时使用 Tern 的等宽字体。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="null cells" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(4) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"NULL 单元格"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="null cells" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：留空时使用主题颜色。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="null cells" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(3) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"BLOB 单元格"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="null cells" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：留空时使用主题颜色。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="null cells" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(2) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"普通单元格"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="null cells" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：留空时使用主题颜色。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="null cells" i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"格式化单元格"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="null cells" i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：留空时使用主题颜色。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the sql editor's font family." i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(3) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"字体"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the sql editor's font family." i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：留空时使用 Tern 的等宽字体。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the sql editor's font family." i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(2) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"用 Tab 字符缩进"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the sql editor's font family." i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时插入空格。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the sql editor's font family." i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"并排显示结果"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="font" i][data-q*="the sql editor's font family." i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时在编辑器下方显示结果。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="allow load_extension from sql" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"允许 SQL 调用 load_extension"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="allow load_extension from sql" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：仅对你信任的数据库开启。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="python interpreter on this machine" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"本机 Python 解释器"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="python interpreter on this machine" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：留空时自动为各笔记本选择。远程笔记本使用所在主机的解释器。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="wrap code" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"代码换行"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="wrap code" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：Markdown 单元格始终换行。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="figure format" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(2) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"图形格式"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="figure format" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：更改后启动的内核使用新格式。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="figure format" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"交互式 HTML 输出"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="figure format" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时静态显示输出。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="model" i][data-q*="the omp model carly thinks with: a role" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"模型"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="model" i][data-q*="the omp model carly thinks with: a role" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：使用你在 omp 中的登录状态。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="voice" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(2) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"语音"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="voice" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：留空时跟随 omp。语音功能需要 omp 登录 ChatGPT（Codex），或将 omp 的 live.endpoint 指向你的实时服务。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="voice" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"打开时启用语音"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="voice" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：无论是否开启，点击麦克风或在空输入框按 Enter 都能切换语音。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="model" i][data-q*="runs through omp with its sign-ins: an omp" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"模型"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="model" i][data-q*="runs through omp with its sign-ins: an omp" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：留空时使用 omp 的 commit 角色，未配置时使用 smol。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="load plugins" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"加载插件"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="load plugins" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭后不加载插件。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="show in the system tray" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"在系统托盘显示"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="show in the system tray" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：也可从此处停止会话服务。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="clicking another session's tab" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"点击其他会话的标签页"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="clicking another session's tab" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：选择「停留」时，双击才切换到其他会话。会话切换器（Ctrl+Shift+Space）和收件箱始终会切换。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="reconnect to remote hosts" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"重新连接远程主机"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="reconnect to remote hosts" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭后保留主机列表，可在「设置 → 主机」手动连接。本机会话始终由守护进程保留。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="confirm before closing" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(2) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"关闭前确认"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="confirm before closing" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：「有程序运行时」仅在命令执行、智能体处理中或编辑器运行等情况下询问。空闲的 Shell 和智能体会直接关闭。锁定的会话始终不能关闭。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="confirm before closing" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"关闭空会话"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="confirm before closing" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：锁定的会话、有停放窗格的会话以及最后一个会话会保留。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="share sessions" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"共享会话"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="share sessions" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭后该服务无法启动，仍可连接其他主机。目前手机和其他电脑还无法连接 Windows 版。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="connection notices" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"连接通知"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="connection notices" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭通知或单独静音主机后，仅更新其状态。你发起的连接失败时仍会显示原因。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="send my model sign-ins" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"同步模型登录凭据"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="send my model sign-ins" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：如果服务会轮换登录令牌，目标主机刷新令牌后，本机可能需要重新登录。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="renderer" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(5) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"渲染器"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="renderer" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(5) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：「自动」使用显卡，并在显卡无响应时停用。重启后生效。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="renderer" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(4) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"抗锯齿"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="renderer" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：文字仍使用单独的平滑方式。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="renderer" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(3) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"MSAA"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="renderer" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：最高使用 GPU 支持的采样数。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="renderer" i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(2) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"帧率上限"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="renderer" i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：降低帧率可以减少高刷新率屏幕上的耗电。实际帧率会下调到整除刷新率的值，例如 165 Hz 显示器上的 60 会以 55 帧绘制。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="renderer" i]) > .pf-fn > p:nth-of-type(5):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"VSync"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="renderer" i]) > .pf-fn > p:nth-of-type(5):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时立即显示每帧，延迟更低但可能撕裂。此项不改变帧率。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="settings.json" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"settings.json"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="settings.json" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：手动编辑后可通过「重新加载」应用更改。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="send crash reports" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(4) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"发送崩溃报告"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="send crash reports" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(4) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：报告也会保存在日志目录。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="send crash reports" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(3) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"主题目录"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="send crash reports" i]) > .pf-fn > p:nth-of-type(2):nth-last-of-type(3) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：目录不存在时可手动创建。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="send crash reports" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(2) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"语法定义目录"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="send crash reports" i]) > .pf-fn > p:nth-of-type(3):nth-last-of-type(2) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：目录不存在时可手动创建。更改在重启后生效。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="send crash reports" i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"omp 目录"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="send crash reports" i]) > .pf-fn > p:nth-of-type(4):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：留空时使用 omp 的默认目录。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="explorer integration" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"资源管理器集成"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="explorer integration" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭时移除这些菜单项。"; font-size:12px; line-height:17px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="update automatically" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) > .pf-fn-row { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"自动更新"; font-size:12px; line-height:16px; }
+}
+
+.pf-sec:has(.pf-row[data-q^="update automatically" i]) > .pf-fn > p:nth-of-type(1):nth-last-of-type(1) { font-size:0!important; line-height:0!important; letter-spacing:0!important;
+  &::after { content:"：关闭后，仅在你选择「检查更新」时检查，已下载的版本也要等你选择「重启以更新」才会安装。"; font-size:12px; line-height:17px; }
+}
